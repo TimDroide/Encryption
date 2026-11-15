@@ -44,3 +44,7 @@ htmlcov/
 # User data
 *.txt.enc
 *.txt.dec
+
+# Challenge solutions (keep private)
+challenges/
+.claude/
